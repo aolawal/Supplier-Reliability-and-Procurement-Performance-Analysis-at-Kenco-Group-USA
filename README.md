@@ -31,7 +31,7 @@ The objective is to transform procurement data into actionable insights that str
 Dataset: 2,000 synthetic procurement records
 Validated reporting population: 1,975 purchase orders
 
-# Tools: · Excel · Power BI · Power Query · DAX
+Tools: · Excel · Power BI · Power Query · DAX
 
 The analysis involved:
 •	Identifying and removing 25 duplicate records.
