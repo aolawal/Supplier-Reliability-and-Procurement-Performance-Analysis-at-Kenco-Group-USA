@@ -239,7 +239,7 @@ Five Power BI pages, each filterable by year, month, warehouse, product category
 <img width="926" height="522" alt="image" src="https://github.com/user-attachments/assets/12ecad9e-f083-4554-b2a9-62df379c70b6" />
 
 
-<img width="899" height="523" alt="image" src="https://github.com/user-attachments/assets/6570ea1a-23e5-4262-b2fe-11638303f5b1" />
+<img width="920" height="523" alt="image" src="https://github.com/user-attachments/assets/d8e4d8b5-3024-4fe3-a690-fe8365a24ad5" />
 
 
 <img width="926" height="520" alt="image" src="https://github.com/user-attachments/assets/1bd4227f-5646-4249-92d6-f713d46d15f4" />
