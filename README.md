@@ -263,4 +263,7 @@ A completed purchase order closes a transaction. Dependable supply protects the 
 
 Tools: Power BI · Power Query · DAX | Author: Segun | Dataset: Kenco_Supplier_Performance_Data.csv (synthetic)
 
+# Please Note : 
+This analysis uses synthetic procurement data for a simulated supply chain scenario. Findings are based on the supplied dashboards and should not be interpreted as actual Kenco Group performance.
+
 
