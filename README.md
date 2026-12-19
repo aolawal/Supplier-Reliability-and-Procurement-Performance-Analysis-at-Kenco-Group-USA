@@ -221,6 +221,33 @@ Introduce outstanding-quantity monitoring, prioritise critical purchase orders a
 •	Escalate persistent supplier failures.
 •	Consider alternative sourcing where operational risk justifies intervention.
 
+# Dashboard Overview
+Five Power BI pages, each filterable by year, month, warehouse, product category, supplier and shipping mode:
+
+| **Dashboard Page** | **Purpose** |
+|---|---|
+| Supplier Reliability & Delivery Performance I | Executive KPI overview, order status, delay reasons, warehouse and product category performance. |
+| Supplier Reliability & Delivery Performance II | Supplier-level order status and delivery distribution. |
+| Supplier Reliability & Delivery Performance III | Supplier scorecard covering order volumes, quantities received, on-time delivery, delays, fulfilment, defects and OTIF. |
+| Lead-Time Reliability Analysis | Expected vs. actual lead times, supplier-level variance and monthly performance trends. |
+| Supplier Quality & Order Fulfilment | Defect rates by supplier and shipping mode, alongside lead-time variance by shipping mode. |
+
+
+<img width="922" height="523" alt="image" src="https://github.com/user-attachments/assets/1b282ec1-9127-413a-a114-aa5acc9ca193" />
+
+
+<img width="926" height="522" alt="image" src="https://github.com/user-attachments/assets/12ecad9e-f083-4554-b2a9-62df379c70b6" />
+
+
+<img width="899" height="523" alt="image" src="https://github.com/user-attachments/assets/6570ea1a-23e5-4262-b2fe-11638303f5b1" />
+
+
+<img width="926" height="520" alt="image" src="https://github.com/user-attachments/assets/1bd4227f-5646-4249-92d6-f713d46d15f4" />
+
+
+<img width="920" height="524" alt="image" src="https://github.com/user-attachments/assets/e98821e0-193d-4dec-8eaf-fd3ac94f804a" />
+
+
 # Executive Conclusion
 The findings demonstrate that supplier reliability, rather than purchase-order completion alone, is the critical priority for improving procurement performance and strengthening supply chain resilience.
 
@@ -233,5 +260,7 @@ The proposed 90-day action plan provides a practical framework to close these pe
 Ultimately, supplier performance should not be measured simply by whether an order is completed, but by whether the right materials arrive on time, in full and to the required quality standards.
 
 A completed purchase order closes a transaction. Dependable supply protects the operation.
+
+Tools: Power BI · Power Query · DAX | Author: Segun | Dataset: Kenco_Supplier_Performance_Data.csv (synthetic)
 
 
