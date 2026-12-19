@@ -79,8 +79,11 @@ Delivery reliability is the core failure
 •	Order fulfilment (92%) and fill rate (98%) are healthy. Suppliers deliver the goods, but not on schedule.
 •	76K units (7%) were ordered but not received.
 
-##### Business implication: Unreliable delivery commitments create potential risks to replenishment planning, inventory availability and warehouse scheduling.
-##### Recommendation: Prioritise on-time delivery and OTIF performance in supplier evaluations, supported by corrective-action plans for recurring failures
+## Business implication: 
+Unreliable delivery commitments create potential risks to replenishment planning, inventory availability and warehouse scheduling.
+
+## Recommendation: 
+Prioritise on-time delivery and OTIF performance in supplier evaluations, supported by corrective-action plans for recurring failures
 
 ## Finding 2: Supplier Lead Times Exceed Procurement Expectations
 Actual lead times average 12 days, compared with 10.51 expected.
@@ -109,13 +112,126 @@ Lead time: five suppliers drive the variance
 
 Highest share of POs fully delivered: Oak 93.59%, Elm 91.36%, Cedar 90.79%, Pinecrest 90.53%, Northfield 89.87%. Lowest: Keystone 78.26%, Ironwood 79.41%, Union 80.00%.
 
-
 The monthly trend also shows a sharp increase in average lead-time deviation between August and October 2025.
 Business implication: Inaccurate lead-time assumptions can weaken procurement scheduling and replenishment decisions.
 
-### Recommendation: Investigate the monthly spike, validate supplier commitments against actual receipt histories and revise planning assumptions where justified.
+## Recommendation: 
+Investigate the monthly spike, validate supplier commitments against actual receipt histories and revise planning assumptions where justified.
 
 
+## Finding 3: Delivery Delays Require Targeted Intervention
 
+The 909 late orders were evenly distributed across the following recorded 5 Delay reasons:
+
+| **Cause** | **Orders** | **Share** | **Supplier Controllability** |
+|---|---:|---:|---|
+| Capacity Constraint | 189 | 21% | Yes |
+| Weather | 188 | 21% | No |
+| Material Shortage | 185 | 20% | Yes |
+| Carrier Delay | 170 | 19% | Partly (carrier management) |
+| Production Backlog | 165 | 18% | Yes |
+| Not Stated | 12 | 1% | Unknown |
+
+About 59% of late orders trace to supplier-side constraints (capacity, materials, backlog). No single cause dominates, so this is a planning and governance problem, not a one-off event.
+
+## Absolute Delay Days:
+Timber (7 days), Oak (6), Elm (6), Juniper (5), Northfield (4) and Ironwood (4) are the worst. Five suppliers (Foxridge, Alder, Union, Pinecrest, Keystone) deliver about 2 days ahead of expectation.
+
+## Business implication: 
+Delivery delays arise across several recorded categories, requiring differentiated operational responses.
+
+## Recommendation:
+•	Strengthen supplier capacity and material-availability planning.
+•	Review carrier performance and contingency arrangements.
+•	Introduce earlier escalation of production delays.
+•	Investigate the 12 unclassified late orders.
+
+
+## Finding 4: Supplier Performance Requires Risk-Based Evaluation
+Supplier performance varies significantly.
+Suppliers requiring priority investigation:
+
+| **Supplier** | **On-Time Delivery** | **OTIF** |
+|---|---:|---:|
+| Juniper | 23% | 19% |
+| Elm | 25% | 23% |
+| Ironwood | 33% | 27% |
+
+Conversely, Alder demonstrates stronger performance, with 92% on-time delivery and 86% OTIF.
+Business implication: Procurement decisions based solely on completed orders may overlook suppliers with persistent delivery failures.
+
+## Recommendation: 
+Introduce supplier scorecards combining punctuality, OTIF, fulfilment, quality and operational criticality.
+
+# Finding 5: Product Quality and Shipping Performance Require Attention
+
+The supplier-quality analysis revealed that:
+•	Defect rates:	Oak, Elm, Timber and Juniper had 4% defect rates while Ironwood, Northfield, York, Summit and Driftwood had 3% defect rate.
+•	Shipping Mode: Parcel had the highest defect rate (4%), while LTL and FTL are 3%.
+•	Lead Time Variance: FTL hds the highest lead-time variance (15.58%), ahead of Parcel (13.45%) and LTL (13.31%)
+
+## Business implication: 
+Supplier quality and shipping performance may contribute to additional receiving, inspection and replenishment challenges.
+
+## Recommendation: 
+Conduct targeted supplier quality reviews, investigate Parcel-related defects and examine FTL lead-time performance.
+
+
+# Finding 6: Order Fulfilment Remains an Improvement Opportunity
+The analysis shows:
+•	92% order fulfilment
+•	93% quantity receipt rate
+•	144 partially delivered orders
+•	53 open orders
+
+# Business implication: 
+Outstanding and incomplete orders create potential inventory availability and procurement follow-up risks.
+
+### Bottom line: 
+Fewer than half of Kenco's purchase orders arrive on time and in full. The failure is not one bad supplier. It is a delivery system with no consistently enforced standard. A small group of suppliers drives most of the damage, and three suppliers prove the target is achievable.
+
+# Recommendation: 
+Introduce outstanding-quantity monitoring, prioritise critical purchase orders and strengthen supplier fulfilment commitments
+
+| **Priority** | **Action** | **Why** | **Owner** |
+|---|---|---|---|
+| 1 | Place the six high-risk suppliers on formal improvement plans with monthly reviews and risk-based scorecards. | They feature across late delivery, lead-time variability and defect rankings. | Procurement |
+| 2 | Enforce delivery and quality SLAs, supported by incentives, penalties and a proposed 98%+ OTD target. | Current OTD of 50% highlights a critical reliability gap. | Procurement / Legal |
+| 3 | Re-baseline supplier lead times, strengthen demand planning and allocate appropriate volumes to reliable suppliers. | Unrealistic lead times increase stock-out, expediting and disruption risks. | Supply / Demand Planning |
+| 4 | Address supplier bottlenecks through capacity commitments, material checks and backlog monitoring. | Capacity, material shortages and production backlogs account for 59% of recorded delays. | Supplier Management |
+| 5 | Strengthen carrier and shipping-mode controls through performance reviews, SLAs and packaging standards. | FTL has the highest lead-time variance (15.58%); Parcel has the highest defect rate (4%). | Logistics |
+| 6 | Improve quality inspections, defect prevention and monitoring of partial and outstanding deliveries. | Approximately 32K defective units and 92% fulfilment highlight improvement opportunities. | Quality / Operations |
+| 7 | Mandate delay-reason capture, investigate the September–October 2025 variance spike and automate risk alerts. | Better visibility enables earlier intervention and more effective root-cause analysis. | Analytics / Operations |
+
+# Implementation Priorities
+
+## Days 1–30: Establish Accountability
+•	Validate KPI calculations and supplier performance baselines.
+•	Investigate recurring delivery failures.
+•	Initiate corrective-action reviews for priority suppliers.
+
+## Days 31–60: Address Operational Weaknesses
+•	Review supplier lead-time commitments.
+•	Investigate the August–October lead-time spike.
+•	Strengthen delivery planning and supplier quality controls.
+
+## Days 61–90: Measure Improvement
+•	Review supplier performance against agreed targets.
+•	Evaluate corrective-action effectiveness.
+•	Escalate persistent supplier failures.
+•	Consider alternative sourcing where operational risk justifies intervention.
+
+# Executive Conclusion
+The findings demonstrate that supplier reliability, rather than purchase-order completion alone, is the critical priority for improving procurement performance and strengthening supply chain resilience.
+
+With approximately half of eligible orders delivered late, OTIF performance at just 45%, and actual lead times consistently exceeding expectations, the analysis exposes significant weaknesses in delivery reliability, supplier accountability and procurement planning.
+
+Management must move beyond retrospective performance monitoring to proactive supplier risk management. This requires prioritising underperforming suppliers, addressing recurring delivery bottlenecks, strengthening quality controls and introducing risk-based supplier evaluations supported by clear accountability and measurable improvement targets.
+
+The proposed 90-day action plan provides a practical framework to close these performance gaps, improve delivery reliability, optimise procurement decisions and reduce operational exposure.
+
+Ultimately, supplier performance should not be measured simply by whether an order is completed, but by whether the right materials arrive on time, in full and to the required quality standards.
+
+A completed purchase order closes a transaction. Dependable supply protects the operation.
 
 
