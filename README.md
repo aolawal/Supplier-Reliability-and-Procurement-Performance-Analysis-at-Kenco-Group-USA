@@ -45,10 +45,10 @@ The analysis involved:
 
 # Approach: 
 I cleaned, validated, analysed and visualised 2,000 synthetic procurement records (1,975 unique POs after removing 25 duplicates) in Power BI. The work covers four areas:
-Delivery reliability: on-time delivery, OTIF, late orders and average delay
-Lead-time consistency: expected vs actual lead time by supplier and month
-Product quality: defect rates by supplier and shipping mode
-Order fulfilment: received vs ordered quantity and order status
+- Delivery reliability: on-time delivery, OTIF, late orders and average delay
+- Lead-time consistency: expected vs actual lead time by supplier and month
+- Product quality: defect rates by supplier and shipping mode
+- Order fulfilment: received vs ordered quantity and order status
 
 # Headline finding: 
 Only 45% of orders arrive on time and in full, against an industry standard of 98%+. Six suppliers drive most of the delays and defects.
@@ -89,8 +89,8 @@ Unreliable delivery commitments create potential risks to replenishment planning
 Prioritise on-time delivery and OTIF performance in supplier evaluations, supported by corrective-action plans for recurring failures
 
 ## Finding 2: Supplier Lead Times Exceed Procurement Expectations
-Actual lead times average 12 days, compared with 10.51 expected.
-The largest reported supplier-level deviations are:
+- Actual lead times average 12 days, compared with 10.51 expected.
+- The largest reported supplier-level deviations are:
 
 ### Supplier performance splits sharply
 
@@ -100,9 +100,9 @@ The largest reported supplier-level deviations are:
 | **Critical Watchlist** | Elm, Oak, Timber, Juniper, Northfield, Ironwood | Each supplier appears in both the lead-time and defect performance rankings (see Sections 3.3 and 3.4). |
 | **Middle Performers** | Granite, Lark, Briar | On-time delivery rates of 66%, 62% and 54%, respectively. Performance remains inconsistent, with scope for improvement. |
 
-•	Elm is the weakest overall: 25% on-time, 75% late, 62% lead-time variance, and 4% to 6% defects.
-•	Juniper delivers on time only 23% of the time and averages 5 days late.
-•	Oak has the highest share of fully delivered POs (93.59%) but the worst lead-time variance (84.72%) and a 4% defect rate. Completion rate alone hides poor reliability.
+- Elm is the weakest overall: 25% on-time, 75% late, 62% lead-time variance, and 4% to 6% defects.
+- Juniper delivers on time only 23% of the time and averages 5 days late.
+- Oak has the highest share of fully delivered POs (93.59%) but the worst lead-time variance (84.72%) and a 4% defect rate. Completion rate alone hides poor reliability.
 
 Lead time: five suppliers drive the variance
 | **Supplier** | **Expected Lead Time (Days)** | **Actual Lead Time (Days)** | **Lead-Time Variance** |
@@ -144,15 +144,15 @@ Timber (7 days), Oak (6), Elm (6), Juniper (5), Northfield (4) and Ironwood (4) 
 Delivery delays arise across several recorded categories, requiring differentiated operational responses.
 
 ## Recommendation:
-•	Strengthen supplier capacity and material-availability planning.
-•	Review carrier performance and contingency arrangements.
-•	Introduce earlier escalation of production delays.
-•	Investigate the 12 unclassified late orders.
+- Strengthen supplier capacity and material-availability planning.
+- Review carrier performance and contingency arrangements.
+- Introduce earlier escalation of production delays.
+- Investigate the 12 unclassified late orders.
 
 
 ## Finding 4: Supplier Performance Requires Risk-Based Evaluation
-Supplier performance varies significantly.
-Suppliers requiring priority investigation:
+- Supplier performance varies significantly.
+- Suppliers requiring priority investigation:
 
 | **Supplier** | **On-Time Delivery** | **OTIF** |
 |---|---:|---:|
@@ -169,9 +169,9 @@ Introduce supplier scorecards combining punctuality, OTIF, fulfilment, quality a
 # Finding 5: Product Quality and Shipping Performance Require Attention
 
 The supplier-quality analysis revealed that:
-•	Defect rates:	Oak, Elm, Timber and Juniper had 4% defect rates while Ironwood, Northfield, York, Summit and Driftwood had 3% defect rate.
-•	Shipping Mode: Parcel had the highest defect rate (4%), while LTL and FTL are 3%.
-•	Lead Time Variance: FTL hds the highest lead-time variance (15.58%), ahead of Parcel (13.45%) and LTL (13.31%)
+- Defect rates:	Oak, Elm, Timber and Juniper had 4% defect rates while Ironwood, Northfield, York, Summit and Driftwood had 3% defect rate.
+- Shipping Mode: Parcel had the highest defect rate (4%), while LTL and FTL are 3%.
+- Lead Time Variance: FTL hds the highest lead-time variance (15.58%), ahead of Parcel (13.45%) and LTL (13.31%)
 
 ## Business implication: 
 Supplier quality and shipping performance may contribute to additional receiving, inspection and replenishment challenges.
@@ -182,10 +182,10 @@ Conduct targeted supplier quality reviews, investigate Parcel-related defects an
 
 # Finding 6: Order Fulfilment Remains an Improvement Opportunity
 The analysis shows:
-•	92% order fulfilment
-•	93% quantity receipt rate
-•	144 partially delivered orders
-•	53 open orders
+- 92% order fulfilment
+- 93% quantity receipt rate
+- 144 partially delivered orders
+- 53 open orders
 
 # Business implication: 
 Outstanding and incomplete orders create potential inventory availability and procurement follow-up risks.
@@ -209,20 +209,20 @@ Introduce outstanding-quantity monitoring, prioritise critical purchase orders a
 # Implementation Priorities
 
 ## Days 1–30: Establish Accountability
-•	Validate KPI calculations and supplier performance baselines.
-•	Investigate recurring delivery failures.
-•	Initiate corrective-action reviews for priority suppliers.
+- Validate KPI calculations and supplier performance baselines.
+- Investigate recurring delivery failures.
+- Initiate corrective-action reviews for priority suppliers.
 
 ## Days 31–60: Address Operational Weaknesses
-•	Review supplier lead-time commitments.
-•	Investigate the August–October lead-time spike.
-•	Strengthen delivery planning and supplier quality controls.
+- Review supplier lead-time commitments.
+- Investigate the August–October lead-time spike.
+- Strengthen delivery planning and supplier quality controls.
 
 ## Days 61–90: Measure Improvement
-•	Review supplier performance against agreed targets.
-•	Evaluate corrective-action effectiveness.
-•	Escalate persistent supplier failures.
-•	Consider alternative sourcing where operational risk justifies intervention.
+- Review supplier performance against agreed targets.
+- Evaluate corrective-action effectiveness.
+- Escalate persistent supplier failures.
+- Consider alternative sourcing where operational risk justifies intervention.
 
 # Dashboard Overview
 Five Power BI pages, each filterable by year, month, warehouse, product category, supplier and shipping mode:
