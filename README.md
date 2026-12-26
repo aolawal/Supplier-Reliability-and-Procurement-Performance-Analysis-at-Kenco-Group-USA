@@ -7,14 +7,17 @@ Project by Segun Lawal
 
 # Executive Summary
 The primary procurement challenge is not order completion, but delivery reliability.
-An analysis of 1,975 purchase orders, following the removal of 25 duplicate records, reveals significant gaps in supplier delivery performance.
-Although 86.5% of purchase orders reached Delivered status, on-time delivery stands at 50%, while On-Time In-Full (OTIF) performance is only 45%.
-Actual supplier lead times exceed expectations by 14.12%, with an average delivery delay of 5.38 days.
-These findings highlight opportunities to strengthen supplier accountability, improve procurement planning and reduce operational disruption through targeted, data-driven interventions.
+- An analysis of 1,975 purchase orders, following the removal of 25 duplicate records, reveals significant gaps in supplier delivery performance.
+- Although 86.5% of purchase orders reached Delivered status, on-time delivery stands at 50%, while On-Time In-Full (OTIF) performance is only 45%.
+- Actual supplier lead times exceed expectations by 14.12%, with an average delivery delay of 5.38 days.
+- These findings highlight opportunities to strengthen supplier accountability, improve procurement planning and reduce operational disruption through targeted, data-driven interventions.
 
 # Business Problem
-Kenco depends on 24 suppliers to deliver products across six categories, ensuring timely, complete, and specification-compliant shipments to five warehouses. Late or incomplete deliveries, as well as defects, disrupt warehouse operations and negatively impact downstream service levels, inventory availability, and cost efficiency. Leadership requires insight into the primary suppliers, shipping methods, and causes of delays to prioritize corrective actions effectively.
-Scope: 2,000 synthetic purchase orders, Jan 2024 to Oct 2025. After removing 25 duplicates in Power Query, 1,975 POs were analysed (1.08M units ordered, 1.00M received).
+Kenco depends on 24 suppliers to deliver products across six categories, ensuring timely, complete, and specification-compliant shipments to five warehouses. Late or incomplete deliveries, as well as defects, disrupt warehouse operations and negatively impact downstream service levels, inventory availability, and cost efficiency. 
+
+Leadership requires insight into the primary suppliers, shipping methods, and causes of delays to prioritize corrective actions effectively.
+Scope: 2,000 synthetic purchase orders, Jan 2024 to Oct 2025. 
+After removing 25 duplicates in Power Query, 1,975 POs were analysed (1.08M units ordered, 1.00M received).
 
 Kenco . Unreliable lead times, late deliveries,. Without clean, structured data on these issues, leadership cannot objectively rank suppliers, find underperformers or make informed procurement decisions.
 
