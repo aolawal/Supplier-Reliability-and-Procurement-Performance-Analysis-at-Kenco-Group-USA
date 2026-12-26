@@ -74,10 +74,10 @@ The analysis supports better supplier selection, procurement planning, delivery 
 Of the 1,811 orders classified by delivery timeliness, 909 were late, representing approximately 50.2%.
 
 Delivery reliability is the core failure
-•	909 of 1,975 POs were late, which is 46% of all POs and 50% of orders with a delivery outcome.
-•	Despite strong order completion of 92%, OTIF performance remains at only 45% against an industry benchmark of 98%+. 
-•	Order fulfilment (92%) and fill rate (98%) are healthy. Suppliers deliver the goods, but not on schedule.
-•	76K units (7%) were ordered but not received.
+- 909 of 1,975 POs were late, which is 46% of all POs and 50% of orders with a delivery outcome.
+- Despite strong order completion of 92%, OTIF performance remains at only 45% against an industry benchmark of 98%+. 
+- Order fulfilment (92%) and fill rate (98%) are healthy. Suppliers deliver the goods, but not on schedule.
+-76K units (7%) were ordered but not received.
 
 ## Business implication: 
 Unreliable delivery commitments create potential risks to replenishment planning, inventory availability and warehouse scheduling.
